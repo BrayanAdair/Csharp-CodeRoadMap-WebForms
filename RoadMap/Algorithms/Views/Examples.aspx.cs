@@ -5,9 +5,9 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
-namespace CodeRoadMap_WebForms.RoadMap.Algorithms
+namespace CodeRoadMap_WebForms.RoadMap.DemosFactory.Views
 {
-    public partial class kadane : System.Web.UI.Page
+    public partial class Examples : System.Web.UI.Page
     {
         protected void Page_Load(object sender, EventArgs e)
         {

@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|c:\\users\\usuario\\documents\\github\\csharp-coderoadmap-webforms\\roadmap\\algorithms\\views\\algorithms.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:roadmap\\algorithms\\views\\algorithms.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|c:\\users\\usuario\\documents\\github\\csharp-coderoadmap-webforms\\roadmap\\algorithms\\views\\algorithms.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:roadmap\\algorithms\\views\\algorithms.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\roadmap\\algorithms\\views\\datastructures.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:roadmap\\algorithms\\views\\datastructures.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\roadmap\\algorithms\\views\\fundamentos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:roadmap\\algorithms\\views\\fundamentos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\roadmap\\algorithms\\views\\examples.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:roadmap\\algorithms\\views\\examples.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\roadmap\\algorithms\\views\\datastructures.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D33EEC44-A4E7-4ED5-B068-F5DCD2A1568F}|CodeRoadMap-WebForms.csproj|solutionrelative:roadmap\\algorithms\\views\\datastructures.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 315,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 307,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Algorithms.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Algorithms.aspx.cs",
+              "RelativeDocumentMoniker": "RoadMap\\Algorithms\\Views\\Algorithms.aspx.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Algorithms.aspx.cs*",
+              "RelativeToolTip": "RoadMap\\Algorithms\\Views\\Algorithms.aspx.cs*",
+              "ViewState": "AgIAAA0KAAAAAAAAAAAwwPQNAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:21:44.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 323,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-07T16:39:56.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\Site.Master",
+              "RelativeDocumentMoniker": "Site.Master",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\Site.Master",
+              "RelativeToolTip": "Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-07T16:39:37.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fundamentos.aspx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Fundamentos.aspx",
+              "RelativeDocumentMoniker": "RoadMap\\Algorithms\\Views\\Fundamentos.aspx",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Fundamentos.aspx",
+              "RelativeToolTip": "RoadMap\\Algorithms\\Views\\Fundamentos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-07T16:39:13.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Algorithms.aspx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Algorithms.aspx",
+              "RelativeDocumentMoniker": "RoadMap\\Algorithms\\Views\\Algorithms.aspx",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Algorithms.aspx",
+              "RelativeToolTip": "RoadMap\\Algorithms\\Views\\Algorithms.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-06T22:07:59.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataStructures.aspx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\DataStructures.aspx",
+              "RelativeDocumentMoniker": "RoadMap\\Algorithms\\Views\\DataStructures.aspx",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\DataStructures.aspx",
+              "RelativeToolTip": "RoadMap\\Algorithms\\Views\\DataStructures.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-07T16:38:56.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataStructures.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\DataStructures.aspx.cs",
+              "RelativeDocumentMoniker": "RoadMap\\Algorithms\\Views\\DataStructures.aspx.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\DataStructures.aspx.cs",
+              "RelativeToolTip": "RoadMap\\Algorithms\\Views\\DataStructures.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:39:05.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Examples.aspx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Examples.aspx",
+              "RelativeDocumentMoniker": "RoadMap\\Algorithms\\Views\\Examples.aspx",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\GitHub\\Csharp-CodeRoadMap-WebForms\\RoadMap\\Algorithms\\Views\\Examples.aspx",
+              "RelativeToolTip": "RoadMap\\Algorithms\\Views\\Examples.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-07T16:39:12.12Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

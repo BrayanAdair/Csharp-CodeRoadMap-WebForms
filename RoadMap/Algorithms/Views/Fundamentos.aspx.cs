@@ -126,33 +126,6 @@ namespace CodeRoadMap_WebForms.RoadMap.DemosFactory.Views
                 lblExceptionHandling.Text += " End of exception handling.";
             }
         }
-        //kadane's algorithm
-        //O(n) time complexity
-        //O(1) space complexity
-        protected int MaxSubArray(int[] nums)
-        {
-            int maxSoFar = nums[0];
-            int maxEndingHere = nums[0];
-            for (int i = 1; i < nums.Length; i++)
-            {
-                maxEndingHere = Math.Max(nums[i], maxEndingHere + nums[i]);
-                maxSoFar = Math.Max(maxSoFar, maxEndingHere);
-            }
-            return maxSoFar;
-        }
-        public static int MaxSubarraySum(int[] nums)
-        {
-            if (nums.Length == 0) 
-                return 0;
-            int maxSuma = nums[0];
-            int sumaActual = nums[0]; 
-            for (int i = 1; i < nums.Length; i++) 
-            {
-                sumaActual = Math.Max(nums[i], sumaActual + nums[i]);
-                maxSuma = Math.Max(maxSuma, sumaActual);
-            }
-            return maxSuma; 
-        }
         //
     }
 }

@@ -78,15 +78,6 @@ namespace CodeRoadMap_WebForms.RoadMap.DemosFactory.Views
         protected global::System.Web.UI.WebControls.Label lblProjectName;
 
         /// <summary>
-        /// Control lblNameOwner.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label lblNameOwner;
-
-        /// <summary>
         /// Control lblExperience.
         /// </summary>
         /// <remarks>
@@ -94,6 +85,15 @@ namespace CodeRoadMap_WebForms.RoadMap.DemosFactory.Views
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Label lblExperience;
+
+        /// <summary>
+        /// Control lblNameOwner.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label lblNameOwner;
 
         /// <summary>
         /// Control lblIfConditional.
@@ -157,14 +157,5 @@ namespace CodeRoadMap_WebForms.RoadMap.DemosFactory.Views
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Label lblExceptionHandling;
-
-        /// <summary>
-        /// Control Label2.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Label Label2;
     }
 }
